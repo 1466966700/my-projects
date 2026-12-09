@@ -1,0 +1,147 @@
+
+## Comprehensive Analysis of Neuro-Cognitive Decoding: From Mental Imagery to REM-State Communication in Military and Civilian Robotics
+The trajectory of neurotechnology has shifted from the realm of speculative science to a robust field of engineering, characterized by the convergence of high-resolution electroencephalography (EEG), advanced deep learning, and real-time robotic integration. Central to this evolution is the ability to decode complex mental states—specifically motor and visual imagery—and, more recently, the highly structured neural activity of Rapid Eye Movement (REM) sleep. This technical report examines the current state of these technologies, tracing their development from laboratory paradigms to operational military systems and life-altering civilian neuroprosthetics. By analyzing the transition from invasive to non-invasive interfaces and the emergence of sleep-based communication, this report provides a granular view of how far the field has progressed as of 2026.
+
+## Foundations of Non-Invasive Neural Signal Acquisition
+The development of brain-computer interfaces (BCIs) rests upon the successful interpretation of the brain's electrical potentials, primarily through electroencephalography (EEG). This non-invasive technology records neural activity originating in the cerebral cortex as a response to spontaneous or evoked stimuli.1 Modern EEG systems utilize wearable sensors typically arranged according to the International 10-20 or 10-10 systems, which standardize electrode placement based on anatomical landmarks such as the nasion and inion.1
+Despite its ubiquity, EEG remains a challenging modality due to the volume conduction effect, where signals are diffused and attenuated as they pass through the meninges, skull, and scalp.1 The resulting data is characterized by a low Signal-to-Noise Ratio (SNR) and is highly susceptible to artifacts from muscle movement (electromyography) and ocular activity (electrooculography).1 To mitigate these issues, contemporary systems incorporate sophisticated pre-processing pipelines, including Artifact Subspace Reconstruction (ASR), Independent Component Analysis (ICA), and bandpass filtering, ensuring that the decoded intent is derived purely from neural oscillations.2
+
+Feature | Description | Technical Requirement
+Temporal Resolution | Millisecond-range capture of neural firing | $\approx 1-10 ms$ 4
+Spatial Resolution | Identification of specific cortical source regions | $16 mm^3$ (N3 Goal) 5
+Signal Amplitude | Measurement of electrical potential | $\mu V$ range 6
+Electrode Type | Interface for signal capture | Dry vs. Wet (Gel) electrodes 1
+The shift toward dry electrode systems has been pivotal for both civilian and military adoption. By eliminating the need for conductive gels, these systems reduce setup time and improve user comfort, which is essential for long-term wearability in real-world settings.1 Research institutions and startups are increasingly integrating AI coprocessors directly into these headsets to enable edge computing, allowing for instantaneous decoding without the latency introduced by cloud-based processing.3
+
+## Decoding Mental Imagery for Intuitive Robotic Control
+Mental imagery, particularly motor imagery (MI), has emerged as the most reliable paradigm for non-invasive BCI control. MI involves the mental rehearsal of a movement without actual physical execution, which activates similar sensorimotor networks in the brain as real movement.8 This "functional equivalence" allows the BCI to detect event-related desynchronization (ERD) in the alpha (8–13 Hz) and beta (15–25 Hz) frequency bands over the motor cortex.8
+
+## Motor vs. Visual Imagery Paradigms
+A critical distinction exists between kinesthetic motor imagery (the feeling of moving) and visual imagery (the visualization of movement). Kinesthetic MI typically yields higher decoding accuracy because it more effectively engages the premotor-parietal circuits.8 Recent studies comparing MI and visual imagery (VI) for robotic control have shown that while MI is superior for determining placement poses and limb movement, VI is highly effective for identifying specific objects for grasping.4
+
+Imagery Type | Function in Robotic Control | Offline Accuracy | Online Accuracy
+Motor Imagery (MI) | Determining placement, direction, and velocity | $76.53\%$ | $62.59\%$ 4
+Visual Imagery (VI) | Identifying and selecting target objects | $44.11\%$ | $40.23\%$ 4
+The integration of these two paradigms has led to dual-channel intent interfaces, where a user visualizes an object to "select" it and then mentally rehearses a movement to "place" it.4 This multi-level cognitive control allows for more naturalistic human-robot interaction, bypassing the need for predefined commands like "move left" or "move right".4
+
+## High-Resolution Decoding of Fine Motor Intent
+Beyond basic directional control, researchers have achieved significant milestones in decoding intricate motor intent, such as individual finger movements and imagined handwriting. Bin He’s group at Carnegie Mellon University demonstrated the first successful control of a robotic hand for continuous movement using non-invasive EEG.10 By employing deep-learning decoding strategies and network fine-tuning, subjects could perform two- and three-finger control tasks simply by thinking about them.10
+Furthermore, systems designed for imagined handwriting can now decode characters with approximately $89.83\%$ accuracy.3 These systems achieve an inference latency of roughly $202.6 ms$, a threshold that is nearly imperceptible to the user, thereby facilitating a seamless feedback loop between neural intent and robotic execution.3 This level of precision is vital for the development of portable BCIs that can assist paralyzed individuals in daily tasks or provide soldiers with the ability to communicate silently in high-stakes environments.3
+
+## Military Applications: The DARPA N3 Program and Neuro-Centric Warfare
+Military interest in BCIs is centered on extending the cognitive and physical capabilities of able-bodied service members. The focus is not merely on restoration but on "super-empowerment," where a single operator can manage complex systems at speeds unattainable through physical interfaces.11
+
+## The Next-Generation Nonsurgical Neurotechnology (N3) Initiative
+DARPA’s N3 program was established to bridge the gap between high-performance invasive systems and safe, portable non-invasive systems.5 The program set ambitious goals for bi-directional communication, requiring the ability to read from and write to 16 independent channels in the brain within $50 ms$.5 This bidirectional capability is crucial; for a soldier to effectively control a drone swarm, they must not only send commands but also receive sensory or tactical feedback directly into their neural pathways.11
+The N3 program was divided into two tracks:
+TA-1 (Non-invasive): Utilizing external modalities such as optics, acoustics, and electromagnetics to interact with the brain through the skull.11
+TA-2 (Minutely invasive): Involving the delivery of nanotransducers via ingestion, injection, or nasal spray.12 These transducers localize near specific neurons and convert neural electrical signals into optical or magnetic signals that can be recorded by an external transceiver.11
+
+Research Team | Track | Primary Mechanism | Projected Application
+Carnegie Mellon | TA-1 | Acousto-optical recording & electric field writing | Multi-tasking & drone control 11
+Battelle | TA-2 | Electromagnetic nanotransducers | Bidirectional machine communication 11
+Johns Hopkins | TA-1 | Coherent optical system for activity correlation | Real-time neural recording 11
+Rice University | TA-2 | Genetic/Nanotech-based neural signaling | Thought-controlled weaponry 15
+While the N3 program is officially complete as of 2024, its legacy persists in the "prototypical" systems now being evaluated for battlefield use.5 These include "neuro-centric" command structures where mission commanders remain involved in operations that unfold at "rapid speed," such as active cyber defense and drone swarm management.11
+
+## Neuro-Centric Warfare and Autonomous Swarms
+The strategic imperative of neurotechnology in modern conflict is most evident in the concept of Neuro-Centric Warfare (NCW). Israeli defense officials confirmed in 2026 the development of BCIs that allow commanders to guide drone swarms via neural signals alone.16 This technology addresses the "OODA loop" (Observe, Orient, Decide, Act) bottleneck; in a scenario where an enemy deploys hundreds of autonomous suicide drones, the time taken for a human to see a threat, decide on a response, and move a joystick is often too long.16
+By tapping directly into neural intent, reaction times are reduced from seconds to milliseconds.16 Commanders use a BCI helmet that fuses biological strategic intent with digital execution speed.16 This allows for the simultaneous interception of dozens of threats, as the operator can shift focus as fluidly as a thought occurs.16 This "cognitive dominance" is intended to render numerical advantages irrelevant by out-thinking the machine swarms of the adversary.16
+
+## Civilian Neuroprosthetics: Restoring Movement and Sensation
+In the civilian sector, the primary drive for neural decoding is the restoration of lost motor and sensory functions. The "how far have they come" metric here is measured by the transition from lab-bound research to FDA-cleared clinical trials and the restoration of the "sense of touch".17
+
+## Bidirectional Sensory Prostheses
+One of the most significant breakthroughs is the restoration of proprioception and somatosensory feedback. For decades, prosthetic users had to rely on visual cues to determine if they were holding an object.18 The iSens (Implanted Somatosensory Electrical Neurostimulation and Sensing) system, developed by Case Western Reserve University, uses electrodes implanted in the arm to detect muscle movement and simultaneously stimulate nerves to relay touch sensation from the prosthetic fingertips to the brain.17
+In clinical trials involving upper-limb amputees, this technology has transformed the prosthesis from a "tool" into an "embodied limb".17 Users report that the restored sense of touch improves self-image and social interaction, such as feeling the hand of a loved one.17 As of 2025, these systems have moved into larger clinical trials, aiming to compare standard prosthetic use against neural-controlled sensory versions in real-world daily activities.17
+
+## Lower-Limb and Speech Restoration
+Lower-limb neuroprosthetics have also advanced, with MIT’s Biomechatronics Group evaluating neural-controlled powered knee and ankle prostheses.19 These bionic limbs use surface EMG to capture neural signals from the residual limb, allowing for volitional control over joint angles and walking cadence.19 This provides stability during complex tasks like stair negotiation and walking on uneven ground, which are difficult for traditional passive prosthetics.19
+Perhaps the most mature civilian application is the speech neuroprosthesis. By 2024, researchers at UC Davis and UCSF demonstrated speech decoding accuracies of $97\%$ to $97.5\%$ in ALS patients.20 These systems use high-density electrode arrays to decode intended words from the motor cortex area responsible for facial movements, allowing patients to "speak" via computer at speeds ranging from $30$ to $90$ words per minute.21
+
+Clinical Application | Modality | Key Outcome | Status (2025-2026)
+Upper-Limb Sensation | iSens (Implanted) | Restored sense of touch and embodiment | Large-scale clinical trial 17
+Lower-Limb Mobility | MIT Powered Leg | Volitional control of bionic joints | Real-world mobility testing 19
+Speech Restoration | Intracortical arrays | 97% accuracy in speech decoding | Fluent conversation for ALS 21
+Stroke Rehabilitation | IpsiHand (EEG) | Enhanced neuroplasticity and recovery | FDA-cleared & Medicare-coded 21
+
+## The REM Sleep Frontier: Decoding the Dreaming Mind
+The user’s query specifically highlights the development of REM sleep decoding for communication and control. This represents the "bleeding edge" of BCI research, where the goal is to utilize the brain’s internally generated imagery for external interaction.
+
+## Visual Decoding and Narrative Reconstruction
+REM sleep is characterized by high levels of cortical activity and vivid imagery, despite muscle atonia (paralysis).22 Early research pioneered the use of fMRI to identify visual content in dreams by comparing sleep-state patterns with wakeful perception patterns.24 As of 2025, researchers have developed "dream decoding" frameworks that reconstruct virtual visual frames from spatiotemporal fMRI sequences.24 These frames are then woven into cohesive narratives using large language models (LLMs), allowing for the "recording" of dream stories.24
+This research has second-order implications for robotic control; if a BCI can decode high-fidelity visual imagery during REM, it can theoretically be trained to decode similar "internal" imagery during wakefulness, enabling "thought-to-image" or "thought-to-action" control without requiring the motor cortex.24
+
+## Inter-Dream Communication and the "Remmyo" Language
+A transformative milestone occurred in late 2024 when the startup REMspace claimed the first successful two-way communication between two individuals during lucid dreaming.23 This experiment bypassed the traditional motor-execution requirement of BCIs by utilizing a custom-designed language called "Remmyo".23 Remmyo is based on micro-twitches of facial muscles detected by high-precision EMG sensors during REM sleep.23
+The communication process followed a rigorous technical sequence:
+Detection: EEG sensors confirm the participant is in REM sleep (theta rhythms $4-8 Hz$).23
+Transmission: A server sends a specific word ("cat") to the dreamer via low-frequency earbuds.23
+Decoding: The dreamer's facial muscles twitch the word in code, which is decoded with a success rate of $78\%$ across multiple trials.23
+Relay: The message is transmitted via a secure server to a second dreamer, who receives it through their own earbuds while asleep.23
+This breakthrough suggests that the dream state could serve as a functional environment for communication, skill-building, or even therapeutic interventions for PTSD-related nightmares.23
+
+## Focused Ultrasound for Lucid Dream Induction
+Commercial efforts like Prophetic AI's "Morpheus-1" are attempting to scale these findings using transcranial focused ultrasound.28 Unlike traditional EEG, which only reads brain activity, Morpheus-1 is a bi-directional "generative ultrasonic transformer".28 It uses EEG to detect the onset of REM and then uses multi-element focused ultrasound to stimulate the prefrontal cortex, inducing a state of lucidity where the dreamer becomes aware they are dreaming.29 By integrating fMRI training data, the device attempts to stabilize the dream state, allowing the user to "control" the dream narrative as if it were a virtual reality environment.29
+
+## Technical and Ethical Constraints: The Governing Framework
+The advancement of these technologies brings significant risks that necessitate a robust governing framework. The transition from "reading" the brain to "writing" to it (neuromodulation) raises profound questions about autonomy and mental privacy.32
+
+## The Evolution of "Neuro-Rights"
+In response to the potential for neural manipulation and "neuroprivacy" breaches, several nations have begun legislating "neuro-rights".34 Chile was the first to enact constitutional protections for mental privacy and mental identity, ensuring that neural data is treated with the same legal sensitivity as physical organs.34
+
+Neuro-Right | Objective | Legal Protection
+Mental Privacy | Control over access to neural information | Protection against "brain-mining" 35
+Personal Identity | Guard against technological alteration of the self | Limit on neuromodulation/personality changes 34
+Free Will | Prevent external interference in decision-making | Regulation of "write-in" BCIs 35
+Fair Access | Ensure equitable availability of augmentation | Prevent "neuro-discrimination" 35
+The "black box" nature of neural decoding algorithms presents a further challenge: if an AI copilot makes a decision for a soldier or a prosthetic user based on decoded intent, who is responsible for that action?.33 Furthermore, most consumer-grade BCI agreements currently grant companies broad rights to sell neural data to third parties, a practice that neuro-rights advocates seek to ban.35
+
+## Hardware Challenges and Signal Integrity
+From an engineering perspective, the primary bottleneck remains signal fidelity. Non-invasive EEG is prone to artifacts from power line interference and muscular noise.1 Invasive systems, while providing higher resolution, face long-term biocompatibility issues such as the formation of glial scars around electrode arrays, which degrades signal quality over time.2
+Novel hardware solutions are emerging to address these limitations. The BISC (Brain-Interface Single Chip) integrates radio transceivers and wireless power circuits directly on a silicon chip, allowing for high-bandwidth data transmission ($100 Mbps$) without the risks of percutaneous wires.36 In the non-invasive sector, hybrid BCIs that combine EEG with functional Near-Infrared Spectroscopy (fNIRS) are being developed to leverage both electrical and hemodynamic signals, improving the robustness of the interface.6
+
+## Synthesis: How Far Have We Come?
+The development of mind-controlled robotic apparatuses has progressed from crude, binary "left/right" commands to sophisticated, multi-joint control driven by high-level cognitive intent. In military applications, the field has transitioned from experimental drone flights to "neuro-centric" command architectures capable of managing autonomous swarms at the speed of thought. The DARPA N3 program and subsequent initiatives have laid the groundwork for non-surgical interfaces that could soon be standard equipment for mission commanders.5
+In the civilian sector, neural decoding has reached a level of maturity where prosthetic limbs are no longer just mechanical replacements but sensory extensions of the human body. Speech and movement restoration for individuals with paralysis has moved into real-time, high-accuracy operation, supported by "shared autonomy" AI systems that compensate for the limitations of non-invasive signals.21
+The most profound shift, however, is the expansion of the "interfacing window" into the sleep state. The decoding of REM imagery and the demonstration of inter-dream communication mark the beginning of a new era where human consciousness is no longer tethered to physical movement or wakefulness.23 As these technologies continue to mature, the primary challenges will shift from the purely technical—improving spatial resolution and reducing latency—to the societal and ethical—defining the boundaries of mental privacy and the legal status of the augmented human mind.
+The integration of EEG-based imagery and REM sleep decoding into robotic systems is no longer a matter of "if" but "how fast." With shipping of lucid-dreaming headbands expected in late 2025 and large-scale military drone deployments in 2026, the era of thought-controlled apparatuses is firmly established.16 The convergence of neuroscience, AI, and robotics has created a feedback loop where each breakthrough in neural decoding directly informs the capabilities of the machines we control, whether in the clinic, on the battlefield, or within the landscape of our dreams.
+
+## Works cited
+EEG-Based BCIs on Motor Imagery Paradigm Using Wearable Technologies: A Systematic Review - PMC, accessed April 2, 2026, https://pmc.ncbi.nlm.nih.gov/articles/PMC10007053/
+NeurIPS Poster Embracing Trustworthy Brain-Agent Collaboration as Paradigm Extension for Intelligent Assistive Technologies, accessed April 2, 2026, https://neurips.cc/virtual/2025/poster/121934
+Low-Latency Neural Inference on an Edge Device for Real-Time Handwriting Recognition from EEG Signals - arXiv, accessed April 2, 2026, https://arxiv.org/html/2510.19832v1
+Robotic Grasping and Placement Controlled by EEG-Based Hybrid Visual and Motor Imagery - arXiv, accessed April 2, 2026, https://arxiv.org/html/2603.03181v1
+N3: Next-Generation Nonsurgical Neurotechnology - DARPA, accessed April 2, 2026, https://www.darpa.mil/research/programs/next-generation-nonsurgical-neurotechnology
+Recent progress on smart lower prosthetic limbs: a comprehensive review on using EEG and fNIRS devices in rehabilitation - Frontiers, accessed April 2, 2026, https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2024.1454262/full
+Noninvasive Braincomputer Interface BCI Hardware Platform Market Outlook 2026-2032, accessed April 2, 2026, https://www.intelmarketresearch.com/non-invasive-brain-computer-interface-hardware-platform-market-24418
+Motor Imagery and Motor Execution: A Narrative Review of Electroencephalographic (EEG) Signatures, Methodological Consistency, and Translational Applications - PMC, accessed April 2, 2026, https://pmc.ncbi.nlm.nih.gov/articles/PMC12550537/
+Vividness of Visual Imagery and Personality Impact Motor-Imagery Brain Computer Interfaces - Frontiers, accessed April 2, 2026, https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2021.634748/full
+BCI Robotic Hand Control Reaches New Finger-Level Milestone | Neuroscience Institute, accessed April 2, 2026, https://www.cmu.edu/ni/news-events/2025/bci-robotic-hand-control
+Six Paths to the Nonsurgical Future of Brain-Machine Interfaces - DARPA, accessed April 2, 2026, https://www.darpa.mil/news/2019/nonsurgical-brain-machine-interfaces
+DARPA's $2 Billion 'AI Next' campaign includes a Next-Generation Nonsurgical Neurotechnology (N3) program - Packt, accessed April 2, 2026, https://www.packtpub.com/en-us/learning/tech-news/darpas-2-billion-ai-next-campaign-includes-a-next-generation-nonsurgical-neurotechnology-n3-program
+Nonsurgical Neural Interfaces Could Significantly Expand Use of Neurotechnology - DARPA, accessed April 2, 2026, https://www.darpa.mil/news/2018/nonsurgical-neural-interfaces
+Mind Control of Machines Isn't Brain Surgery Any More - AFCEA International, accessed April 2, 2026, https://www.afcea.org/signal-media/cyber-edge/mind-control-machines-isnt-brain-surgery-any-more
+DARPA Announces that Six Teams Will Receive Funding Under the Next-Generation Nonsurgical Neurotechnology (N3) Program | Battelle News Article, accessed April 2, 2026, https://www.battelle.org/insights/newsroom/news-details/2021/09/09/darpa-announces-that-six-teams-will-receive-funding-under-the-next-generation-nonsurgical-neurotechnology-(n3)-program
+The future of war is in the mind: Israel's neural drones | The ..., accessed April 2, 2026, https://www.jpost.com/defense-and-tech/article-888043
+New clinical trial to test sensory prostheses for people with upper ..., accessed April 2, 2026, https://case.edu/news/new-clinical-trial-test-sensory-prostheses-people-upper-limb-loss
+Walter Reed Clinical Trial Participant Restores Sense of Touch from Neural-Enabled Prosthetic Hand, accessed April 2, 2026, https://walterreed.tricare.mil/News-Gallery/Articles/Article/4347483/walter-reed-clinical-trial-participant-restores-sense-of-touch-from-neural-enab
+Study Details | NCT07204912 | Evaluation of a Neural-Controlled Powered Prosthesis Across Diverse Real-World Tasks | ClinicalTrials.gov, accessed April 2, 2026, https://clinicaltrials.gov/study/NCT07204912
+Thrilling progress in brain-computer interfaces from UC labs | University of California, accessed April 2, 2026, https://www.universityofcalifornia.edu/news/thrilling-progress-brain-computer-interfaces-uc-labs
+Brain-Computer Interfaces (BCIs): 2024–2025 Advances and Trends : r/Realms_of_Omnarai, accessed April 2, 2026, https://www.reddit.com/r/Realms_of_Omnarai/comments/1lte4d3/braincomputer_interfaces_bcis_20242025_advances/
+Deciphering Neural Codes of Memory during Sleep - PMC, accessed April 2, 2026, https://pmc.ncbi.nlm.nih.gov/articles/PMC5434457/
+REMspace: The True Story of Two People Who Spoke While Sleeping | by Tommaso, accessed April 2, 2026, https://medium.com/@tommasostoppani17/whispers-in-dreams-the-true-story-of-two-people-who-spoke-while-sleeping-443eccbdd984
+Decoding the Dreams into a Coherent Video Story from fMRI Signals 2 - 2 2Work in progress, accessed April 2, 2026, https://arxiv.org/html/2501.09350v1
+Beyond the brain-computer interface: Decoding brain activity as a tool to understand neuronal mechanisms subtending cognition and behavior - Frontiers, accessed April 2, 2026, https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2022.811736/full
+ISASBHARAT Newsletter, accessed April 2, 2026, https://isasbharat.in/admin/img/reports/ISASnews%20letter%203rd%20issu.pdf
+Exploring the Role of Science Fiction in Modern Technology - OBEEKYO, accessed April 2, 2026, https://obeekyo.com/blog/exploring-the-role-of-science-fiction-in-modern-technology/
+Control your dreams using AI - The Rundown AI, accessed April 2, 2026, https://www.therundown.ai/p/lucid-dreaming-with-ai
+This AI headband allows you to control your dreams: Here's how Prophetic Halo works - Mint, accessed April 2, 2026, https://www.livemint.com/ai/this-ai-headband-allows-you-to-control-your-dreams-heres-how-prophetic-halo-works-11706940091311.html
+Halo AI headband lets you control your dreams! Get lucid dreams on demand - HT Tech, accessed April 2, 2026, https://tech.hindustantimes.com/wearables/news/halo-ai-headband-lets-you-control-your-dreams-get-lucid-dreams-on-demand-71706867134675.html
+MORPHEUS-1: The world's first multi-modal generative ultrasonic transformer designed to induce and stabilize lucid dreams. : r/singularity - Reddit, accessed April 2, 2026, https://www.reddit.com/r/singularity/comments/19fd21t/morpheus1_the_worlds_first_multimodal_generative/
+Ethical and Legal Challenges of Neurotech | DLA Piper, accessed April 2, 2026, https://www.dlapiper.com/insights/publications/2025/03/ethical-and-legal-challenges-of-neurotech
+Neurotechnology: Navigating the Ethical and Legal Labyrinth of Brain-Computer Interfaces BCI | Cerebralink Neurotech Consultancy, accessed April 2, 2026, https://www.cerebralink.com/post/neurotechnology-navigating-the-ethical-and-legal-labyrinth-of-brain-computer-interfaces
+Toward Ethical and Transparent Brain-Computer Interfaces: Challenges and Perspectives in EEG-Based AI | IntechOpen, accessed April 2, 2026, https://www.intechopen.com/online-first/1236175
+The Controversial Push for New Brain and Neurorights, accessed April 2, 2026, https://www.jmir.org/2025/1/e72270
+Scientists reveal a tiny brain chip that streams thoughts in real time | ScienceDaily, accessed April 2, 2026, https://www.sciencedaily.com/releases/2025/12/251209234139.htm
+Brain–computer interface control with artificial intelligence copilots - PMC - NIH, accessed April 2, 2026, https://pmc.ncbi.nlm.nih.gov/articles/PMC12599856/

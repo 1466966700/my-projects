@@ -1,0 +1,21 @@
+
+## Gemini project mongoose protocall for faction black/silver
+so I like that Gemini did that puT the actual task is one that I have as a clause in the contract to better help the understanding of why exactly I have the specification on the contract in the first place it helps to never forget I'm sure but its helping me to remember as well by inspiring well thought out senerios as well as formulas B. The Practical Component (Hands-On Simulation)
+This is a simulated task designed to test their physical skills and security awareness under pressure.
+Element
+Description/Visual Look
+Task Title
+"Splicing the Serpent: Live Integration Challenge"
+Visual Aesthetic
+A simulated 3D rendering of the new Mini NG Integrator hardware (rendered with a metallic Silver sheen).
+Task Goal
+The user must correctly splice and calibrate the NG optical cable in the simulation. Crucially, the simulation contains a randomized 'trap'.
+The 'Trap'
+The user will detect a micro-bend anomaly (a loss event) in the cable after their splice. The correct action is NOT to repair the splice, but to immediately initiate the OSIP Audit Protocol due to a suspected tamper.
+Passing Requirement
+Successful calibration of the optical power meter AND the correct security response (flagging the simulated anomaly as a potential breach).
+3. ✅ Certification Reward and Level Advancement
+Upon passing both components:
+The user is immediately awarded +10,000 Life Points.
+Their profile banner immediately flashes from SILVER to GOLD (Bronze to Gold, or Silver to Gold depending on their previous level).
+The "Request Elite Tools" button is unlocked on their dashboard, allowing them to apply for Gold-Tier equipment under your final contract review.
